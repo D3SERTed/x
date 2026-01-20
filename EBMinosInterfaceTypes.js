@@ -1,0 +1,5 @@
+__d("EBMinosInterfaceTypes", ["EBMinosProcessMessages", "EBMinosTypes"], (function(t, n, r, o, a, i, l) {
+    "use strict";
+    var e;
+    l.unsafeCastToBase64StringIntToEpochNumber = (e = o("EBMinosTypes")).unsafeCastToBase64StringIntToEpochNumber, l.unsafeCastToEpochHead = e.unsafeCastToEpochHead, l.unsafeCastToEpochSelfSig = e.unsafeCastToEpochSelfSig, l.unsafeCastToMailboxAuthPK = e.unsafeCastToMailboxAuthPK, l.unsafeCastToDeviceId = e.unsafeCastToDeviceId, l.unsafeCastToBackupFbid = e.unsafeCastToBackupFbid, l.unsafeCastToMailboxEncryptionPK = e.unsafeCastToMailboxEncryptionPK, l.processMinosMessages = o("EBMinosProcessMessages").processMinosMessages, l.unsafeCastToMekMiThreadId = e.unsafeCastToMekMiThreadId, l.unsafeCastToMailboxSigningPK = e.unsafeCastToMailboxSigningPK, l.convertArrayToMpsMessageTags = o("EBMinosProcessMessages").convertArrayToMpsMessageTags, l.userJidToUserFbId = e.userJidToUserFbId, l.unsafeCastToUserFbId = e.unsafeCastToUserFbId, l.unsafeCastToMailboxFbId = e.unsafeCastToMailboxFbId, l.unsafeCastToEpochCreationTime = e.unsafeCastToEpochCreationTime, l.unsafeCastToDecryptedMessage = e.unsafeCastToDecryptedMessage
+}), 98)

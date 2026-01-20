@@ -1,0 +1,37 @@
+__d("InstagramMediaProductTypeName", ["$InternalEnum"], (function(t, n, r, o, a, i) {
+    var e = n("$InternalEnum")({
+            LIVE: "live",
+            FEED: "feed",
+            STORY: "story",
+            DIRECT: "direct",
+            IGTV: "igtv",
+            NAMETAG: "nametag",
+            DIRECT_AUDIO: "direct_audio",
+            CAROUSEL_ITEM: "carousel_item",
+            CAROUSEL_CONTAINER: "carousel_container",
+            PROFILE_PIC: "profile_pic",
+            AD: "ad",
+            AR_EFFECT_PREVIEW: "ar_effect_preview",
+            DIRECT_PERMANENT: "direct_permanent",
+            SELFIE_STICKER: "selfie_sticker",
+            COWATCH_LOCAL: "cowatch_local",
+            CLIPS: "clips",
+            GUIDE_MEDIA_FACADE: "guide_media_facade",
+            FUNDRAISER_COVER: "fundraiser_cover",
+            LIVE_ARCHIVE: "live_archive",
+            HIGHLIGHT_POST_FACADE: "highlight_post_facade",
+            DIRECT_THREAD: "direct_thread",
+            SCHEDULED_LIVE: "scheduled_live",
+            RATINGS_AND_REVIEWS: "ratings_and_reviews",
+            DIRECT_HEADMOJI: "direct_headmoji",
+            CLIPS_PREVIEW: "clips_preview",
+            REPOST_MEDIA_FACADE: "repost_media_facade",
+            STORY_INTERACTION_RESPONSE: "story_interaction_response",
+            MEDIA_KIT: "media_kit",
+            TEXT_POST: "text_post",
+            NOTE_AUDIO: "note_audio",
+            DIRECT_MESSAGE_COMMENT_FACADE: "direct_message_comment_facade"
+        }),
+        l = e;
+    i.default = l
+}), 66)

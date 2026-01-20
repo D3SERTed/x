@@ -1,0 +1,8 @@
+__d("convertToViewabilityPercentage", [], (function(t, n, r, o, a, i) {
+    "use strict";
+
+    function e(e) {
+        return e >= .99 ? 100 : e >= .75 ? 75 : e >= .5 ? 50 : e >= .25 ? 25 : e >= 0 ? 0 : -2
+    }
+    i.default = e
+}), 66)

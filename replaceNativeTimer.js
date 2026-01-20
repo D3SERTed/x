@@ -1,0 +1,6 @@
+__d("replaceNativeTimer", ["Hyperion", "cancelAnimationFrame", "clearInterval", "clearTimeout", "requestAnimationFrame", "setInterval", "setTimeout"], (function(t, n, r, o, a, i) {
+    n("Hyperion"), t.__fbNativeSetTimeout = t.setTimeout, t.__fbNativeClearTimeout = t.clearTimeout, t.__fbNativeSetInterval = t.setInterval, t.__fbNativeClearInterval = t.clearInterval, t.__fbNativeRequestAnimationFrame = t.requestAnimationFrame, t.__fbNativeCancelAnimationFrame = t.cancelAnimationFrame, n("setTimeout").nativeBackup = t.setTimeout, n("clearTimeout").nativeBackup = t.clearTimeout, n("setInterval").nativeBackup = t.setInterval, n("clearInterval").nativeBackup = t.clearInterval, n("requestAnimationFrame").nativeBackup = t.requestAnimationFrame, n("cancelAnimationFrame").nativeBackup = t.cancelAnimationFrame, t.setTimeout = n("setTimeout"), t.clearTimeout = n("clearTimeout"), t.setInterval = n("setInterval"), t.clearInterval = n("clearInterval"), t.requestAnimationFrame = n("requestAnimationFrame"), t.cancelAnimationFrame = n("cancelAnimationFrame");
+
+    function e() {}
+    a.exports = e
+}), null)

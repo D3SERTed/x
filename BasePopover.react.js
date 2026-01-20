@@ -1,0 +1,48 @@
+__d("BasePopover.react", ["dangerouslyCoerceAriaLabelPlaceholder", "react", "react-strict-dom", "testID"], (function(t, n, r, o, a, i, l) {
+    "use strict";
+    var e = ["ref", "aria-describedby", "aria-label", "aria-labelledby", "arrowAlignment", "arrowFill", "arrowImpl", "id", "role", "testid", "xstyle"],
+        s, u = s || (s = o("react")),
+        c = {
+            root: {
+                position: "x1n2onr6",
+                $$css: !0
+            }
+        };
+
+    function d(t) {
+        var n = t.ref,
+            a = t["aria-describedby"],
+            i = t["aria-label"],
+            l = t["aria-labelledby"],
+            s = t.arrowAlignment,
+            d = s === void 0 ? "center" : s,
+            m = t.arrowFill,
+            p = t.arrowImpl,
+            _ = t.id,
+            f = t.role,
+            g = f === void 0 ? "dialog" : f,
+            h = t.testid,
+            y = t.xstyle,
+            C = babelHelpers.objectWithoutPropertiesLoose(t, e);
+        return p ? u.jsx(p, babelHelpers.extends({
+            "aria-describedby": a,
+            "aria-label": i,
+            "aria-labelledby": l,
+            arrowAlignment: d,
+            arrowFill: m,
+            id: _,
+            ref: n,
+            role: g,
+            testid: void 0,
+            xstyle: y
+        }, C)) : u.jsx(o("react-strict-dom").html.div, babelHelpers.extends({
+            "aria-label": r("dangerouslyCoerceAriaLabelPlaceholder")(i),
+            "aria-labelledby": l,
+            id: _,
+            ref: n,
+            role: g,
+            style: [c.root, y]
+        }, r("testID")(h), C))
+    }
+    d.displayName = d.name + " [from " + i.id + "]", l.default = d
+}), 98)

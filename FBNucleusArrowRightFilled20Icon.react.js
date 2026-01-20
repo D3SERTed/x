@@ -1,0 +1,24 @@
+__d("FBNucleusArrowRightFilled20Icon.react", ["react"], (function(t, n, r, o, a, i, l) {
+    "use strict";
+    var e, s = e || (e = o("react"));
+
+    function u(e) {
+        return s.jsxs("svg", babelHelpers.extends({
+            viewBox: "0 0 20 20",
+            width: "1em",
+            height: "1em",
+            fill: "currentColor"
+        }, e, {
+            children: [e.title != null && s.jsx("title", {
+                children: e.title
+            }), e.children != null && s.jsx("defs", {
+                children: e.children
+            }), s.jsx("path", {
+                d: "M11.957 3.043a1 1 0 1 0-1.414 1.414c.639.639 1.321 1.32 2.019 2.015.839.837 1.7 1.696 2.531 2.528H2.75a1 1 0 1 0 0 2h12.337l-2.556 2.556-.002.001-1.986 1.986a1 1 0 0 0 1.414 1.414l1.987-1.986.002-.002c1.068-1.067 2.172-2.17 3.207-3.207.973-.973.977-2.55.004-3.526-1.027-1.03-2.126-2.126-3.188-3.185l-2.012-2.008z"
+            })]
+        }))
+    }
+    u.displayName = u.name + " [from " + i.id + "]", u._size = 20, u._isSVG = !0;
+    var c = u;
+    l.default = c
+}), 98)

@@ -1,0 +1,102 @@
+__d("PolarisReportConstants", [], (function(t, n, r, o, a, i) {
+    "use strict";
+    var e = "https://help.instagram.com/426700567389543/",
+        l = "https://transparency.meta.com/policies/community-standards",
+        s = "https://help.instagram.com/535503073130320/",
+        u = "https://help.instagram.com/126382350847838",
+        c = "https://help.instagram.com/222826637847963",
+        d = "https://help.instagram.com/581066165581870/",
+        m = "https://help.instagram.com/629037417957828",
+        p = {
+            CHEVRON_BUTTON: 1,
+            HIDE_AD_BUTTON: 3,
+            REPORT_AD_BUTTON: 2,
+            REPORT_BUTTON: 4
+        },
+        _ = {
+            AR_EFFECT_PROFILE_PREVIEW: 15,
+            COMMENTS: 3,
+            COMMUNITY_NOTE: 42,
+            DIRECT_MESSAGES: 7,
+            DIRECT_THREAD: 22,
+            DISCOVER: 5,
+            ENCRYPTED_DIRECT_MESSAGE: 30,
+            ENCRYPTED_DIRECT_THREAD: 41,
+            FEED: 1,
+            FUNDRAISER: 26,
+            GUIDE: 27,
+            HASHTAGS: 11,
+            LIVE: 8,
+            POST: 6,
+            PRODUCT: 9,
+            PROFILE: 2,
+            STORY: 4
+        },
+        f = {
+            BLOCK_ACTOR: 2,
+            EATING_DISORDER_EDUCATION_ACTION: 18,
+            HOW_TO_BLOCK_USER_EDUCATION: 11,
+            IG_AVATAR_VIEWER: 36,
+            IP_VIOLATION_EDUCATION: 3,
+            ISSUE_WITH_APPOINTMENT_EDUCATION: 20,
+            LEARN_MORE_ADS: 19,
+            LEARN_MORE_COMMERCE_EXTERNAL_REVIEW_TAKEDOWN: 25,
+            LEARN_MORE_EDUCATION: 10,
+            LEARN_MORE_SCHOOL_REPORTING: 34,
+            MUTE_ACTOR: 21,
+            MUTE_CHANNEL: 32,
+            NOTIFY_GUARDIAN: 23,
+            OPEN_CROWDTANGLE: 17,
+            OPEN_EMOTIONAL_SUPPORT: 29,
+            OPEN_LILA_HELP: 28,
+            OPEN_NCMEC_TAKEITDOWN: 27,
+            OPEN_SCC: 24,
+            OPEN_STOP_NCII: 26,
+            PLACE_HOLDER_BULLY_CONTENT_ACTION: 13,
+            PLACE_HOLDER_CONTENT_ACTION: 12,
+            PLACE_HOLDER_I_JUST_DONT_LIKE_CONTENT_ACTION: 14,
+            REMOVE_ACTOR: 33,
+            REPORT_COMMENT: 22,
+            REPORT_CONTENT: 1,
+            REPORT_CONTENT_EDUCATION_ACTION: 7,
+            REPORT_CONTENT_EDUCATION_ANNOYING_ACTION: 6,
+            REPORT_CONTENT_EDUCATION_IMPERSONATION_SOMEONE_I_KNOW: 9,
+            REPORT_CONTENT_HARASSMENT_CELEBRITY: 5,
+            REPORT_CONTENT_HARASSMENT_ME_OR_SOMEONE_I_KNOW: 4,
+            RESTRICT_ACTOR: 16,
+            SCHOOL_REPORTING_EDUCATIONAL_RESOURCES: 35,
+            SELF_INJURY_EDUCATION_ACTION: 15,
+            SEND_REPORT_TO_FEDIVERSE: 31,
+            SUPPORT_HUB: 30,
+            TURN_ON_ODNC: 37,
+            UNFOLLOW: 8
+        },
+        g = {
+            AD: 7,
+            AR_EFFECT: 12,
+            COMMENT: 2,
+            DIRECT_MESSAGE: 3,
+            DIRECT_MESSAGE_THREAD: 4,
+            ENCRYPTED_DIRECT_MESSAGE: 18,
+            FUNDRAISER: 14,
+            GUIDE: 15,
+            HASHTAG: 8,
+            LIVE_QUESTION: 19,
+            MEDIA: 1,
+            PRODUCT: 6,
+            USER: 5
+        },
+        h = {
+            PERSON_SELECTOR: 1,
+            SELECTED_MESSAGES: 2
+        },
+        y = {
+            tag_type: "ig_user_impersonation_someone_i_know",
+            title: "Someone I know"
+        },
+        C = {
+            tag_type: "ig_user_impersonation_someone_i_follow",
+            title: "Someone I follow"
+        };
+    i.InstagramBlockGuideUrl = e, i.InstagramCommunityGuidelinesUrl = l, i.InstagramIntellectualPropertyGuideUrl = s, i.InstagramCopyrightGuidelinesUrl = u, i.InstagramTrademarkGuidelinesUrl = c, i.InstagramTermsOfUseUrl = d, i.InstagramMusicGuidelines = m, i.FRXEntryPoint = p, i.FRXLocation = _, i.FRXActionType = f, i.FRXObjectType = g, i.IGUserImpersonationSomeoneIKnowTag = y, i.IGUserImpersonationSomeoneIFollowTag = C
+}), 66)
